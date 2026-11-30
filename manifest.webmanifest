@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Elomeno7 — Private Chat",
+  "short_name": "Elomeno7",
+  "description": "A simple private two-person chat app.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10131d",
+  "theme_color": "#10131d",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
